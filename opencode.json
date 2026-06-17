@@ -1,0 +1,96 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "default_agent": "plan",
+  "share": "manual",
+  "autoupdate": "notify",
+  "snapshot": true,
+  "skills": {
+    "paths": [".opencode/skills"]
+  },
+  "watcher": {
+    "ignore": [
+      "node_modules/**",
+      ".expo/**",
+      ".expo-shared/**",
+      "ios/Pods/**",
+      "android/.gradle/**",
+      "android/app/build/**",
+      "build/**",
+      "dist/**",
+      "coverage/**",
+      "*.xcarchive",
+      "*.ipa",
+      "*.apk",
+      "*.aab"
+    ]
+  },
+  "permission": {
+    "read": "allow",
+    "glob": "allow",
+    "grep": "allow",
+    "list": "allow",
+    "lsp": "allow",
+    "skill": {
+      "*": "allow"
+    },
+    "task": {
+      "*": "ask",
+      "explore": "allow",
+      "mobile-architect": "allow",
+      "react-native-specialist": "ask",
+      "expo-specialist": "ask",
+      "eas-build-specialist": "ask",
+      "ios-specialist": "ask",
+      "android-specialist": "ask",
+      "api-integrator": "ask",
+      "ui-polisher": "ask",
+      "tester": "ask",
+      "release-manager": "ask",
+      "security-reviewer": "allow",
+      "performance-reviewer": "allow"
+    },
+    "edit": "ask",
+    "bash": {
+      "*": "ask",
+      "pwd": "allow",
+      "ls": "allow",
+      "ls *": "allow",
+      "git status*": "allow",
+      "git diff*": "allow",
+      "git log*": "allow",
+      "npm test*": "allow",
+      "npm run test*": "allow",
+      "pnpm test*": "allow",
+      "pnpm run test*": "allow",
+      "yarn test*": "allow",
+      "yarn run test*": "allow",
+      "bun test*": "allow",
+      "npx expo-doctor*": "allow",
+      "npx expo doctor*": "allow",
+      "expo doctor*": "allow",
+      "eas build*": "ask",
+      "eas submit*": "ask",
+      "eas credentials*": "ask",
+      "fastlane *": "ask",
+      "git push*": "ask",
+      "git tag*": "ask",
+      "git reset*": "ask",
+      "git clean*": "ask",
+      "rm *": "ask",
+      "rm -rf *": "deny",
+      "sudo *": "deny"
+    },
+    "external_directory": {
+      "*": "ask"
+    },
+    "webfetch": "allow",
+    "websearch": "allow",
+    "question": "allow",
+    "todowrite": "allow",
+    "doom_loop": "ask"
+  },
+  "tool_output": {
+    "max_lines": 1200,
+    "max_bytes": 50000
+  }
+}
